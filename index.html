@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alka Mehta | Financial Analyst &amp; FP&amp;A E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --paper: #FCFBFD;
+      --blush: #FFF0F6;
+      --blush-2: #FFE0EC;
+      --black: #0A0A0C;
+      --charcoal: #1D1D22;
+      --slate: #555561;
+      --pink: #FF267A;
+      --pink-deep: #CC125B;
+      --pink-glow: #FF8AB8;
+      --line: #E7E3E6;
+      --line-dark: #25252D;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--white);
+      color: var(--black);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* TOP BAR */
+    .topbar {
+      background: var(--pink);
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 0.45rem 1.5rem;
+      text-align: center;
+    }
+
+    /* NAVIGATION */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10, 10, 12, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line-dark);
+      color: var(--white);
+    }
+
+    .nav-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .brand-mark {
+      width: 11px;
+      height: 11px;
+      background: var(--pink);
+      transform: rotate(45deg);
+      box-shadow: 0 0 12px var(--pink);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      list-style: none;
+      font-size: 0.87rem;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      color: #D6D6E0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--pink-glow);
+    }
+
+    .nav-pill {
+      background: var(--pink);
+      color: var(--white) !important;
+      padding: 0.48rem 1.05rem;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .nav-pill:hover {
+      background: var(--pink-deep);
+    }
+
+    /* HERO */
+    .hero {
+      background: var(--black);
+      color: var(--white);
+      padding: 4rem 1.5rem 4.2rem;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 3px solid var(--pink);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -120px;
+      bottom: -140px;
+      width: 440px;
+      height: 440px;
+      background: radial-gradient(circle, rgba(255, 38, 122, 0.25) 0%, rgba(10, 10, 12, 0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-wrap {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 2.75rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .role-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 38, 122, 0.14);
+      border: 1px solid rgba(255, 38, 122, 0.5);
+      color: var(--pink-glow);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.38rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 1.15rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(3.1rem, 5.8vw, 4.9rem);
+      font-weight: 700;
+      line-height: 0.98;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 em {
+      color: var(--pink);
+      font-style: italic;
+    }
+
+    .positioning {
+      font-size: 1.08rem;
+      color: #F2F2F7;
+      max-width: 650px;
+      margin-bottom: 1.25rem;
+    }
+
+    .positioning strong {
+      color: var(--pink-glow);
+    }
+
+    .meta-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .chip {
+      background: #16161C;
+      border: 1px solid #2D2D38;
+      color: #E4E4EE;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.38rem 0.8rem;
+      border-radius: 8px;
+    }
+
+    .chip b {
+      color: var(--pink-glow);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+    }
+
+    .contact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.9rem;
+      font-size: 0.86rem;
+      color: #C8C8D4;
+      padding: 0.85rem 0;
+      margin-bottom: 1.6rem;
+      border-top: 1px solid #24242D;
+      border-bottom: 1px solid #24242D;
+    }
+
+    .contact-strip a:hover {
+      color: var(--pink-glow);
+      text-decoration: underline;
+    }
+
+    .mini-pill-btn {
+      background: #1C1C24;
+      border: 1px solid #383846;
+      color: var(--pink-glow);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .mini-pill-btn:hover {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: var(--white);
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.78rem 1.35rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: 1.5px solid transparent;
+    }
+
+    .btn-pink {
+      background: var(--pink);
+      color: var(--white);
+      box-shadow: 0 10px 24px rgba(255, 38, 122, 0.28);
+    }
+
+    .btn-pink:hover {
+      background: var(--pink-deep);
+      transform: translateY(-2px);
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--black);
+    }
+
+    .btn-white:hover {
+      background: var(--blush);
+      transform: translateY(-2px);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: #464654;
+      color: var(--white);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--pink);
+      color: var(--pink-glow);
+    }
+
+    /* PORTRAIT FRAME */
+    .portrait-card {
+      background: #141419;
+      border: 1.5px solid #2D2D38;
+      border-radius: 22px;
+      padding: 0.95rem;
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .portrait-box {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 15px;
+      overflow: hidden;
+      border: 2px solid var(--pink);
+      background: #1C1C24;
+      position: relative;
+    }
+
+    .portrait-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .portrait-placeholder {
+      display: none;
+      width: 100%;
+      height: 100%;
+      padding: 1.5rem;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+      background: linear-gradient(160deg, #1E1E26 0%, #111115 100%);
+    }
+
+    .portrait-placeholder .avatar-circle {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      background: var(--pink);
+      color: var(--white);
+      font-family: var(--font-serif);
+      font-size: 2.2rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.85rem;
+    }
+
+    .portrait-placeholder small {
+      color: var(--pink-glow);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      margin-top: 0.5rem;
+    }
+
+    .portrait-foot {
+      margin-top: 0.8rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: #B8B8C6;
+    }
+
+    .live-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    .live-dot::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22C55E;
+    }
+
+    /* FINANCE SNAPSHOT STRIP */
+    .kpi-strip {
+      background: var(--blush);
+      border-bottom: 1px solid var(--blush-2);
+      padding: 1.35rem 1.5rem;
+    }
+
+    .kpi-grid {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+    }
+
+    .kpi-item {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--pink);
+      border-radius: 10px;
+      padding: 0.9rem 1.1rem;
+    }
+
+    .kpi-num {
+      font-family: var(--font-mono);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--black);
+    }
+
+    .kpi-num span {
+      color: var(--pink);
+    }
+
+    .kpi-label {
+      font-size: 0.8rem;
+      color: var(--slate);
+      margin-top: 0.15rem;
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 4.75rem 1.5rem;
+    }
+
+    .section-tint {
+      background: var(--blush);
+      border-top: 1px solid var(--blush-2);
+      border-bottom: 1px solid var(--blush-2);
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+    }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .sec-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--pink-deep);
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .sec-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.2rem, 3.8vw, 3.1rem);
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--black);
+    }
+
+    .sec-sub {
+      max-width: 520px;
+      color: var(--slate);
+      font-size: 0.93rem;
+    }
+
+    /* FILTER TABS */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tab-btn {
+      background: var(--white);
+      border: 1.5px solid var(--black);
+      color: var(--black);
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active,
+    .tab-btn:hover {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: var(--white);
+    }
+
+    /* PROJECT CARDS */
+    .projects-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .case-card {
+      background: var(--white);
+      border: 1.5px solid var(--black);
+      border-radius: 18px;
+      box-shadow: 6px 6px 0 var(--black);
+      overflow: hidden;
+    }
+
+    .case-top {
+      background: var(--black);
+      color: var(--white);
+      padding: 1.45rem 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      border-bottom: 3px solid var(--pink);
+    }
+
+    .case-badge-row {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .case-idx {
+      background: var(--pink);
+      color: var(--white);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.18rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .case-cat {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--pink-glow);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .case-top h3 {
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .role-box {
+      background: #18181F;
+      border: 1px solid #32323E;
+      border-left: 3px solid var(--pink);
+      padding: 0.65rem 0.95rem;
+      border-radius: 10px;
+      max-width: 390px;
+      font-size: 0.82rem;
+      color: #ECECF5;
+    }
+
+    .role-box strong {
+      color: var(--pink-glow);
+    }
+
+    .ppo-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .ppo-cell {
+      padding: 1.65rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-right: 1px solid var(--line);
+    }
+
+    .ppo-cell:last-child {
+      border-right: none;
+      background: var(--blush);
+    }
+
+    .ppo-title {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--pink-deep);
+      margin-bottom: 0.7rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .ppo-title::before {
+      content: "";
+      width: 14px;
+      height: 2px;
+      background: var(--pink);
+    }
+
+    .ppo-cell p {
+      font-size: 0.91rem;
+      color: var(--charcoal);
+      margin-bottom: 1rem;
+    }
+
+    .stat-line {
+      font-family: var(--font-mono);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--black);
+      margin-bottom: 0.35rem;
+    }
+
+    .stat-line span {
+      color: var(--pink);
+    }
+
+    .proof-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .proof-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.65rem 0.9rem;
+      border-radius: 10px;
+      border: 1.5px solid var(--black);
+      background: var(--white);
+      color: var(--black);
+      font-size: 0.81rem;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+
+    .proof-link:hover {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: var(--white);
+    }
+
+    .proof-link.main-link {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .proof-link.main-link:hover {
+      background: var(--pink);
+      border-color: var(--pink);
+    }
+
+    /* SKILLS & TOOLS */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.85rem;
+    }
+
+    .panel {
+      background: var(--white);
+      border: 1.5px solid var(--black);
+      border-radius: 18px;
+      padding: 1.85rem;
+    }
+
+    .panel.dark {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .panel h3 {
+      font-family: var(--font-serif);
+      font-size: 1.95rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .panel-note {
+      font-size: 0.85rem;
+      color: var(--slate);
+      margin-bottom: 1.35rem;
+    }
+
+    .panel.dark .panel-note {
+      color: #B4B4C2;
+    }
+
+    .item-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .item-row {
+      background: var(--blush);
+      border: 1px solid var(--blush-2);
+      border-radius: 11px;
+      padding: 0.82rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .panel.dark .item-row {
+      background: #16161C;
+      border-color: #292933;
+    }
+
+    .item-name {
+      font-weight: 700;
+      font-size: 0.91rem;
+      display: block;
+    }
+
+    .item-sub {
+      font-size: 0.78rem;
+      color: var(--slate);
+    }
+
+    .panel.dark .item-sub {
+      color: #A4A4B2;
+    }
+
+    .prof-badge {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: var(--white);
+      border: 1px solid var(--black);
+      color: var(--black);
+      white-space: nowrap;
+    }
+
+    .panel.dark .prof-badge {
+      background: rgba(255, 38, 122, 0.16);
+      border-color: var(--pink);
+      color: var(--pink-glow);
+    }
+
+    /* EDUCATION */
+    .edu-cols {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
+    }
+
+    .edu-box {
+      background: var(--paper);
+      border: 1.5px solid var(--black);
+      border-top: 4px solid var(--pink);
+      border-radius: 14px;
+      padding: 1.4rem;
+    }
+
+    .edu-term {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--pink-deep);
+      margin-bottom: 0.35rem;
+    }
+
+    .edu-box h4 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      margin-bottom: 0.25rem;
+    }
+
+    .edu-box p {
+      font-size: 0.86rem;
+      color: var(--slate);
+    }
+
+    /* FOOTER & DIRECT INQUIRY */
+    .footer {
+      background: var(--black);
+      color: var(--white);
+      padding: 3.75rem 1.5rem 2.2rem;
+      border-top: 3px solid var(--pink);
+    }
+
+    .foot-grid {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2.25rem;
+      align-items: start;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid #24242E;
+    }
+
+    .foot-grid h2 {
+      font-family: var(--font-serif);
+      font-size: 2.4rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .foot-grid h2 em {
+      color: var(--pink);
+      font-style: italic;
+    }
+
+    .contact-form-box {
+      background: #14141A;
+      border: 1px solid #2B2B36;
+      border-radius: 16px;
+      padding: 1.35rem;
+    }
+
+    .contact-form-box h3 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--pink-glow);
+      margin-bottom: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-family: var(--font-mono);
+    }
+
+    .form-field {
+      width: 100%;
+      background: #0D0D12;
+      border: 1px solid #323240;
+      color: var(--white);
+      border-radius: 9px;
+      padding: 0.65rem 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .form-field:focus {
+      outline: none;
+      border-color: var(--pink);
+    }
+
+    .foot-base {
+      max-width: 1160px;
+      margin: 1.35rem auto 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: #9A9AA8;
+    }
+
+    /* IN-PAGE PDF VIEWER OVERLAY (SAME TAB) */
+    .pdf-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(10, 10, 12, 0.92);
+      padding: 1.25rem;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pdf-modal.open {
+      display: flex;
+    }
+
+    .pdf-shell {
+      width: 100%;
+      max-width: 1020px;
+      height: 90vh;
+      background: var(--white);
+      border: 2px solid var(--pink);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pdf-bar {
+      background: var(--black);
+      color: var(--white);
+      padding: 0.75rem 1.15rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      border-bottom: 2px solid var(--pink);
+    }
+
+    .pdf-bar span {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--pink-glow);
+    }
+
+    .pdf-frame {
+      flex: 1;
+      width: 100%;
+      border: none;
+      background: #222;
+    }
+
+    @media (max-width: 960px) {
+      .hero-wrap,
+      .foot-grid {
+        grid-template-columns: 1fr;
+      }
+      .portrait-card {
+        max-width: 330px;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .ppo-row {
+        grid-template-columns: 1fr;
+      }
+      .ppo-cell {
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+      }
+      .two-col,
+      .edu-cols {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <span>PGDM (Financial Management) · FIIB New Delhi · Seeking Financial Analyst &amp; FP&amp;A Opportunities</span>
+  </div>
+
+  <nav class="navbar" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark"></span>
+        <span>Alka Mehta</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#projects">Case Studies (3)</a></li>
+        <li><a href="#competencies">Skills &amp; Tools</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="https://github.com/alkamehta728-rgb" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a href="#contact" class="nav-pill">Get in Touch</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- CLUSTER A: IDENTITY, PORTRAIT, CONTACT & RESUME -->
+  <header id="top" class="hero">
+    <div class="hero-wrap">
+      <div>
+        <div class="role-tag">Finance &amp; FP&amp;A Portfolio · 2026–2028</div>
+        <h1>Alka <em>Mehta</em></h1>
+
+        <p class="positioning">
+          Accountancy-trained finance graduate (<strong>B.Com</strong>) pursuing <strong>PGDM (Financial Management)</strong> at FIIB New Delhi, focused on <strong>Financial Analyst</strong> and <strong>Financial Planning &amp; Analysis (FP&amp;A)</strong> roles through multi-year financial statement analysis, earnings-quality checks, and evidence-backed decision support.
+        </p>
+
+        <div class="meta-chips">
+          <span class="chip"><b>TARGET:</b> Financial Analyst · FP&amp;A</span>
+          <span class="chip"><b>B.COM (ACCOUNTANCY):</b> 70.25%</span>
+          <span class="chip"><b>CAT 2025:</b> 79.90%ile</span>
+        </div>
+
+        <div class="contact-strip">
+          <span>📍 New Delhi, India</span>
+          <a href="mailto:28-alka.mehta@fiib.edu.in" title="Email 28-alka.mehta@fiib.edu.in">✉️ 28-alka.mehta@fiib.edu.in</a>
+          <button type="button" onclick="copyEmail(this)" class="mini-pill-btn">Copy Email</button>
+          <a href="tel:+917667987536">📞 +91-7667987536</a>
+        </div>
+
+        <div class="cta-row">
+          <button type="button" onclick="openResumeViewer()" class="btn btn-pink">
+            View Résumé (PDF)
+          </button>
+          <a href="Alka%20Mehta%20Resume%20(PGDMFM005).pdf" download="Alka Mehta Resume (PGDMFM005).pdf" class="btn btn-white">
+            Download PDF ⬇
+          </a>
+          <a href="https://www.linkedin.com/in/alka-mehta-6989543aa/" target="_blank" rel="noopener noreferrer" class="btn btn-white">
+            LinkedIn ↗
+          </a>
+          <a href="https://github.com/alkamehta728-rgb" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- PHOTO CARD -->
+      <aside class="portrait-card">
+        <div class="portrait-box">
+          <img
+            id="alkaPortrait"
+            src="https://raw.githubusercontent.com/alkamehta728-rgb/Alka-Mehta-PORTFOLIO-FINAL/main/ALKA%20PHOTO.jpg"
+            alt="Alka Mehta — PGDM Financial Management Student at FIIB"
+            onerror="
+              if (!this.dataset.triedLocal) {
+                this.dataset.triedLocal = '1';
+                this.src = 'ALKA PHOTO.jpg';
+              } else {
+                this.style.display = 'none';
+                document.getElementById('portraitFallback').style.display = 'flex';
+              }
+            "
+          />
+          <div id="portraitFallback" class="portrait-placeholder">
+            <div class="avatar-circle">AM</div>
+            <strong>Alka Mehta</strong>
+            <span style="font-size:0.84rem; color:#D4D4E0; margin-top:0.25rem;">PGDM (Financial Management) · FIIB</span>
+            <small>Verify ALKA PHOTO.jpg in Alka-Mehta-PORTFOLIO-FINAL</small>
+          </div>
+        </div>
+        <div class="portrait-foot">
+          <span class="live-dot">Available for Finance &amp; FP&amp;A</span>
+          <span style="font-family:var(--font-mono); color:var(--pink-glow);">FM-005</span>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- QUANTIFIED PROOF SNAPSHOT -->
+  <div class="kpi-strip">
+    <div class="kpi-grid">
+      <div class="kpi-item">
+        <div class="kpi-num">FY17–<span>FY26</span></div>
+        <div class="kpi-label">10-Year TCS financial &amp; earnings-quality review</div>
+      </div>
+      <div class="kpi-item">
+        <div class="kpi-num"><span>34</span> / 35</div>
+        <div class="kpi-label">Top prototype score in Coca-Cola AI strategy case</div>
+      </div>
+      <div class="kpi-item">
+        <div class="kpi-num">₹<span>1,000</span> Cr</div>
+        <div class="kpi-label">7-pillar source-linked PM2.5 allocation model</div>
+      </div>
+      <div class="kpi-item">
+        <div class="kpi-num"><span>79.90</span> %ile</div>
+        <div class="kpi-label">CAT 2025 score alongside 70.25% B.Com</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CLUSTER B: 3 CORE SHOWCASED PROJECTS (PURPOSE -> PROCESS -> OUTCOME) -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">Cluster B · Purpose &rarr; Process &rarr; Outcome</span>
+          <h2 class="sec-title">Featured Finance &amp; Strategy Work</h2>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Filter case studies">
+          <button class="tab-btn active" data-filter="all">All Work (3)</button>
+          <button class="tab-btn" data-filter="fpa">Financial Analysis &amp; FP&amp;A</button>
+          <button class="tab-btn" data-filter="decision">Decision Support &amp; Allocation</button>
+        </div>
+      </div>
+
+      <div class="projects-list">
+
+        <!-- CASE 01: TCS 10-YEAR FINANCIAL & EARNINGS QUALITY -->
+        <article class="case-card" data-category="fpa">
+          <div class="case-top">
+            <div>
+              <div class="case-badge-row">
+                <span class="case-idx">CASE 01</span>
+                <span class="case-cat">Financial Analysis · Scenario Planning</span>
+              </div>
+              <h3>TCS 10-Year Financial &amp; Earnings Quality Analysis (FY2017–FY2026)</h3>
+            </div>
+            <div class="role-box">
+              <strong>My Role &amp; Contribution:</strong> Analyzed 10-year consolidated ratios, Beneish M-Score, accrual quality, and base-case vs. bad-case scenario assumptions.
+            </div>
+          </div>
+
+          <div class="ppo-row">
+            <div class="ppo-cell">
+              <div>
+                <div class="ppo-title">Purpose</div>
+                <p>
+                  Evaluate 10 years of consolidated financial performance for Tata Consultancy Services (FY2017–FY2026) to test earnings quality, cash conversion, and downside resilience for FP&amp;A planning.
+                </p>
+              </div>
+              <a href="https://github.com/alkamehta728-rgb/Alka-Mehta-PORTFOLIO-FINAL" target="_blank" rel="noopener noreferrer" class="proof-link">
+                <span>GitHub Portfolio Repository</span>
+                <span>↗</span>
+              </a>
+            </div>
+
+            <div class="ppo-cell">
+              <div>
+                <div class="ppo-title">Process</div>
+                <p>
+                  Tracked decade-long financial ratios, evaluated Beneish M-Score and accrual signals to verify accounting quality, and compared base-case vs. bad-case operating trajectories.
+                </p>
+              </div>
+              <a href="https://tcs-dashboard-qt3kxjop6d3ejzgrjthzih.streamlit.app/" target="_blank" rel="noopener noreferrer" class="proof-link">
+                <span>View Ratio &amp; Scenario Model</span>
+                <span>↗</span>
+              </a>
+            </div>
+
+            <div class="ppo-cell">
+              <div>
+                <div class="ppo-title">Outcome</div>
+                <div class="stat-line">10 Yrs <span>(FY17–26)</span></div>
+                <p>
+                  Built an interactive Streamlit financial dashboard and team presentation translating multi-year ratios and scenario stress tests into structured FP&amp;A takeaways.
+                </p>
+              </div>
+              <a href="https://tcs-dashboard-qt3kxjop6d3ejzgrjthzih.streamlit.app/" target="_blank" rel="noopener noreferrer" class="proof-link main-link">
+                <span>Open Live Streamlit Dashboard</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CASE 02: COCA-COLA PORTFOLIO STRATEGY & PRICING TRADE-OFF -->
+        <article class="case-card" data-category="decision fpa">
+          <div class="case-top">
+            <div>
+              <div class="case-badge-row">
+                <span class="case-idx">CASE 02</span>
+                <span class="case-cat">Portfolio Economics · Price vs. Volume</span>
+              </div>
+              <h3>Coca-Cola Portfolio Rebalancing &amp; Pricing Trade-Off Assistant</h3>
+            </div>
+            <div class="role-box">
+              <strong>My Role &amp; Contribution:</strong> Built the highest-scoring individual AI prototype (LT-01) with verified E01–E09 evidence grounding and pricing/volume risk checks.
+            </div>
+          </div>
+
+          <div class="ppo-row">
+            <div class="ppo-cell">
+              <div>
+                <div class="ppo-title">Purpose</div>
+                <p>
+                  Address how Coca-Cola can grow healthier beverage revenue amid sugar taxation and shifting demand (66% U.S. lower-sugar shift; Zero Sugar +9% vs. Trademark Coke +2% volume) without eroding core franchise strength.
+                </p>
+              </div>
+              <div class="proof-stack">
+                <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Falkamehta728-rgb%2FAlka-Mehta-PORTFOLIO-FINAL%2Fmain%2FAI_Capstone_PPT_LT_1_final_version%2520final%2520(1)%2520(1).pptx" target="_blank" rel="noopener noreferrer" class="proof-link">
+                  <span>View Capstone Presentation (PPT)</span>
+                  <span>↗</span>
+                </a>
+                <a href="AI_Capstone_PPT_LT_1_final_version%20final%20(1)%20(1).pptx" download class="proof-link">
+                  <span>Download Capstone PPT File</span>
+                  <span>⬇</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="ppo-cell">
+              <div>
+                <div class="ppo-title">Process</div>
+                <p>
+                  Engineered an evidence-grounded Gemini Gem tied to verified filings and reports (Coca-Cola FY24 results, PepsiCo 10-K, WHO SSB Tax 2025), separating +11% price / +1% volume signals from unverified sugar-tier margin claims.
+                </p>
+              </div>
+              <a href="https://github.com/alkamehta728-rgb/coca-cola-strategic-management-chatbot" target="_blank" rel="noopener noreferrer" class="proof-link">
+                <span>Open GitHub Project Repo</span>
+                <span>↗</span>
+              </a>
+            </div>
+
+            <div class="ppo-cell">
+              <div>
+                <div class="ppo-title">Outcome</div>
+                <div class="stat-line"><span>34</span> / 35 Score</div>
+                <p>
+                  Scored joint #1 across five team prototypes on seven evaluation criteria and received pilot readiness sign-off with human decision gates intact.
+                </p>
+              </div>
+              <a href="https://gemini.google.com/gem/1oLe-XQcIcDYv3G3_NlcSGeep99lFT5Wc?usp=sharing" target="_blank" rel="noopener noreferrer" class="proof-link main-link">
+                <span>Launch Live Prototype Assistant</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CASE 03: AIRSAATHI ₹1,000 CR SOURCE-LINKED FUND PLAN -->
+        <article class="case-card" data-category="decision fpa">
+          <div class="case-top">
+            <div>
+              <div class="case-badge-row">
+                <span class="case-idx">CASE 03</span>
+                <span class="case-cat">Capital Allocation · Evidence Budgeting</span>
+              </div>
+              <h3>AirSaathi: Delhi-NCR PM2.5 Source-Linked ₹1,000 Cr Fund Plan</h3>
+            </div>
+            <div class="role-box">
+              <strong>My Role &amp; Contribution:</strong> Co-developed the 7-stage diagnostic assistant and mapped a ₹1,000 Cr allocation across seven emission pillars proportional to source shares.
+            </div>
+          </div>
+
+          <div class="ppo-row">
+            <div class="ppo-cell">
+              <div>
+                <div class="ppo-title">Purpose</div>
+                <p>
+                  Prioritize interventions for Delhi-NCR's PM2.5 challenge (102 µg/m³ annual level vs. 40 µg/m³ India standard; ~34.9% local vs. ~65% regional NCR contribution) so spending links directly to measurable source reduction.
+                </p>
+              </div>
+              <div class="proof-stack">
+                <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Falkamehta728-rgb%2FAlka-Mehta-PORTFOLIO-FINAL%2Fmain%2FWinter%2520Pollution%2520ppt%2520LT%252001.pptx" target="_blank" rel="noopener noreferrer" class="proof-link">
+                  <span>View Case &amp; Evidence Deck (PPT)</span>
+                  <span>↗</span>
+                </a>
+                <a href="Winter%20Pollution%20ppt%20LT%2001.pptx" download class="proof-link">
+                  <span>Download Case PPT File</span>
+                  <span>⬇</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="ppo-cell">
+              <div>
+                <div class="ppo-title">Process</div>
+                <p>
+                  Structured CPCB, WHO, DPCC, and CAQM evidence into a 7-step workflow (Detect &rarr; Measure) and modeled an illustrative ₹1,000 Cr budget (₹250 Cr Transport, ₹220 Cr Industry, ₹220 Cr Stubble, ₹140 Cr Dust, ₹170 Cr Enforcement/Response).
+                </p>
+              </div>
+              <a href="https://github.com/alkamehta728-rgb/Alka-Mehta-PORTFOLIO-FINAL" target="_blank" rel="noopener noreferrer" class="proof-link">
+                <span>View GitHub Workfiles</span>
+                <span>↗</span>
+              </a>
+            </div>
+
+            <div class="ppo-cell">
+              <div>
+                <div class="ppo-title">Outcome</div>
+                <div class="stat-line">₹<span>1,000</span> Cr Plan</div>
+                <p>
+                  Delivered a live decision-support assistant and source-linked budgeting blueprint tying 100% of controllable allocation to verifiable air-quality outcomes.
+                </p>
+              </div>
+              <a href="https://gemini.google.com/gem/1RCxGIJk4Xh0avvQufhRd5ETL2p-pjv2z?usp=sharing" target="_blank" rel="noopener noreferrer" class="proof-link main-link">
+                <span>Open Live AirSaathi Assistant</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CLUSTER C: SEPARATE SKILLS & TOOLS -->
+  <section id="competencies" class="section section-tint">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">Cluster C · Honest &amp; Separate</span>
+          <h2 class="sec-title">Analytical Skills vs. Software Tools</h2>
+        </div>
+        <p class="sec-sub">
+          Kept distinct and rated conservatively to match actual coursework and project deliverables.
+        </p>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>Finance &amp; Analytical Skills</h3>
+          <p class="panel-note">Capabilities applied in financial modeling, reporting, and case analysis.</p>
+          <div class="item-stack">
+            <div class="item-row">
+              <div>
+                <span class="item-name">Financial Statement &amp; Ratio Analysis</span>
+                <span class="item-sub">10-year ratio evaluation &amp; financial health diagnostics</span>
+              </div>
+              <span class="prof-badge">Proficient</span>
+            </div>
+            <div class="item-row">
+              <div>
+                <span class="item-name">Accountancy &amp; Financial Reporting</span>
+                <span class="item-sub">B.Com (Accountancy) foundation &amp; PGDM-FM core</span>
+              </div>
+              <span class="prof-badge">Proficient</span>
+            </div>
+            <div class="item-row">
+              <div>
+                <span class="item-name">Scenario &amp; Variance Trade-Off Analysis</span>
+                <span class="item-sub">Base vs. bad-case scenarios &amp; price/volume evaluation</span>
+              </div>
+              <span class="prof-badge">Working Knowledge</span>
+            </div>
+            <div class="item-row">
+              <div>
+                <span class="item-name">Source-Grounded Resource Allocation</span>
+                <span class="item-sub">Evidence registers &amp; pillar-wise budget mapping</span>
+              </div>
+              <span class="prof-badge">Proficient</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel dark">
+          <h3>Tools &amp; Platforms</h3>
+          <p class="panel-note">Software used independently across spreadsheets, decks, and repositories.</p>
+          <div class="item-stack">
+            <div class="item-row">
+              <div>
+                <span class="item-name">Microsoft Excel</span>
+                <span class="item-sub">Structured financial schedules, tables &amp; calculations</span>
+              </div>
+              <span class="prof-badge">Independent</span>
+            </div>
+            <div class="item-row">
+              <div>
+                <span class="item-name">Microsoft PowerPoint &amp; Word</span>
+                <span class="item-sub">Case decks, structured summaries &amp; reports</span>
+              </div>
+              <span class="prof-badge">Independent</span>
+            </div>
+            <div class="item-row">
+              <div>
+                <span class="item-name">GitHub &amp; GitHub Desktop</span>
+                <span class="item-sub">Repository management, commits &amp; GitHub Pages hosting</span>
+              </div>
+              <span class="prof-badge">Working Knowledge</span>
+            </div>
+            <div class="item-row">
+              <div>
+                <span class="item-name">Google Gemini Gems</span>
+                <span class="item-sub">Evidence-restricted assistant design &amp; testing</span>
+              </div>
+              <span class="prof-badge">Proficient</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">Academic Background</span>
+          <h2 class="sec-title">Education &amp; Exam Benchmark</h2>
+        </div>
+      </div>
+
+      <div class="edu-cols">
+        <div class="edu-box">
+          <div class="edu-term">2026 – 2028 · Pursuing</div>
+          <h4>PGDM (Financial Management)</h4>
+          <p>Fortune Institute of International Business (FIIB), New Delhi</p>
+        </div>
+        <div class="edu-box">
+          <div class="edu-term">2018 – 2021 · 70.25%</div>
+          <h4>B.Com (Accountancy)</h4>
+          <p>Shershah College, Veer Kunwar Singh University</p>
+        </div>
+        <div class="edu-box">
+          <div class="edu-term">2025 · 79.90 Percentile</div>
+          <h4>CAT 2025 Score</h4>
+          <p>Quantitative &amp; analytical benchmark · Fluent in English &amp; Hindi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER WITH DIRECT INQUIRY -->
+  <footer id="contact" class="footer">
+    <div class="foot-grid">
+      <div>
+        <h2>Open to <em>Financial Analyst</em> &amp; <em>FP&amp;A</em> roles.</h2>
+        <p style="color:#C2C2D0; font-size:0.92rem; margin:0.45rem 0 1.2rem;">
+          New Delhi · <a href="mailto:28-alka.mehta@fiib.edu.in" style="color:#FF8AB8; text-decoration:underline;">28-alka.mehta@fiib.edu.in</a> · +91-7667987536
+        </p>
+        <div class="cta-row">
+          <a href="mailto:28-alka.mehta@fiib.edu.in" class="btn btn-pink">Email ↗</a>
+          <button type="button" onclick="copyEmail(this)" class="btn btn-ghost">Copy Email</button>
+          <a href="https://www.linkedin.com/in/alka-mehta-6989543aa/" target="_blank" rel="noopener noreferrer" class="btn btn-white">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <form class="contact-form-box" onsubmit="sendRecruiterMessage(event)">
+        <h3>Send Quick Message to Alka</h3>
+        <input type="text" id="senderName" class="form-field" placeholder="Your Name & Company" required />
+        <input type="text" id="senderRole" class="form-field" placeholder="Role / Subject (e.g., FP&A Internship)" required />
+        <textarea id="senderMsg" class="form-field" rows="2" placeholder="Short message..." required></textarea>
+        <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+          <button type="submit" class="btn btn-pink" style="padding:0.6rem 1.15rem; font-size:0.82rem;">Send Email ↗</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="foot-base">
+      <span>© 2026 Alka Mehta · FIIB PGDM (Financial Management)</span>
+      <span>Aligned with FIIB E-Portfolio Development Framework</span>
+    </div>
+  </footer>
+
+  <!-- SAME-TAB IN-PAGE PDF VIEWER -->
+  <div id="resumePdfModal" class="pdf-modal" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
+    <div class="pdf-shell">
+      <div class="pdf-bar">
+        <span id="pdfModalTitle">Alka Mehta Resume (PGDMFM005).pdf</span>
+        <div style="display:flex; gap:0.5rem; align-items:center;">
+          <a href="Alka%20Mehta%20Resume%20(PGDMFM005).pdf" download="Alka Mehta Resume (PGDMFM005).pdf" class="mini-pill-btn">Download PDF ⬇</a>
+          <button type="button" onclick="closeResumeViewer()" class="mini-pill-btn" style="background:var(--pink); color:#fff; border-color:var(--pink);">Close ✕</button>
+        </div>
+      </div>
+      <iframe id="resumePdfFrame" class="pdf-frame" title="Alka Mehta Résumé PDF"></iframe>
+    </div>
+  </div>
+
+  <script>
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const caseCards = document.querySelectorAll('.case-card');
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const selected = btn.getAttribute('data-filter');
+        caseCards.forEach((card) => {
+          const cats = card.getAttribute('data-category');
+          card.style.display = (selected === 'all' || cats.includes(selected)) ? 'block' : 'none';
+        });
+      });
+    });
+
+    function openResumeViewer() {
+      const modal = document.getElementById('resumePdfModal');
+      const frame = document.getElementById('resumePdfFrame');
+      // Uses the uploaded PDF directly on GitHub Pages (same tab, no GitHub blob server error)
+      frame.src = 'Alka%20Mehta%20Resume%20(PGDMFM005).pdf#toolbar=1&view=FitH';
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeResumeViewer() {
+      const modal = document.getElementById('resumePdfModal');
+      const frame = document.getElementById('resumePdfFrame');
+      modal.classList.remove('open');
+      frame.src = '';
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('resumePdfModal').addEventListener('click', (e) => {
+      if (e.target.id === 'resumePdfModal') closeResumeViewer();
+    });
+
+    function copyEmail(btn) {
+      const email = '28-alka.mehta@fiib.edu.in';
+      const original = btn.textContent;
+      const done = () => {
+        btn.textContent = 'Copied ✓';
+        setTimeout(() => { btn.textContent = original; }, 2200);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(email).then(done).catch(() => fallbackCopy(email, done));
+      } else {
+        fallbackCopy(email, done);
+      }
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      if (cb) cb();
+    }
+
+    function openAlkaEmail(e, rawSubject, rawBody) {
+      if (e) e.preventDefault();
+      const email = '28-alka.mehta@fiib.edu.in';
+      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      const su = rawSubject ? encodeURIComponent(rawSubject) : '';
+      const body = rawBody ? encodeURIComponent(rawBody) : '';
+
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(email).catch(() => {});
+      }
+
+      if (isMobile) {
+        const params = [];
+        if (su) params.push('subject=' + su);
+        if (body) params.push('body=' + body);
+        window.location.href = 'mailto:' + email + (params.length ? '?' + params.join('&') : '');
+        return;
+      }
+
+      const gmailParams = ['view=cm', 'fs=1', 'to=' + email];
+      if (su) gmailParams.push('su=' + su);
+      if (body) gmailParams.push('body=' + body);
+      const gmailUrl = 'https://mail.google.com/mail/?' + gmailParams.join('&');
+      const win = window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+      if (!win) {
+        window.location.href = 'mailto:' + email;
+      }
+    }
+
+    function sendRecruiterMessage(e) {
+      e.preventDefault();
+      const name = document.getElementById('senderName').value.trim();
+      const role = document.getElementById('senderRole').value.trim();
+      const msg = document.getElementById('senderMsg').value.trim();
+      const subject = encodeURIComponent(role || 'Financial Analyst / FP&A Opportunity');
+      const body = encodeURIComponent(`Hi Alka,\n\n${msg}\n\nRegards,\n${name}`);
+      window.location.href = `mailto:28-alka.mehta@fiib.edu.in?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
